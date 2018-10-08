@@ -1,1 +1,1 @@
-Account | Market | Public | Trade 
+Account | Market | Public | Trade
