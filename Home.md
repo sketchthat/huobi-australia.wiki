@@ -1,7 +1,7 @@
-- **[Account Methods](https://github.com/sketchthat/huobi-australia/wiki/Account-Methods)**
+- **[Account Functions](https://github.com/sketchthat/huobi-australia/wiki/Account-Functions)**
 
-- **[Public Methods](https://github.com/sketchthat/huobi-australia/wiki/Public-Methods)**
+- **[Public Functions](https://github.com/sketchthat/huobi-australia/wiki/Public-Functions)**
 
-- **[Market Methods](https://github.com/sketchthat/huobi-australia/wiki/Market-Methods)**
+- **[Market Functions](https://github.com/sketchthat/huobi-australia/wiki/Market-Functions)**
 
-- **[Trade Methods](https://github.com/sketchthat/huobi-australia/wiki/Trade-Methods)**
+- **[Trade Functions](https://github.com/sketchthat/huobi-australia/wiki/Trade-Functions)**
